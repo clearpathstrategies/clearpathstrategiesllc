@@ -3,7 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClearPath Strategies — Military-Grade Problem Solving for Complex Organizations</title>
+  <title>ClearPath Strategies — Executable Plans for Defense and Mission-Driven Organizations</title>
+  <meta name="description" content="ClearPath Strategies is an SBA-certified Service-Disabled Veteran-Owned Small Business that turns hard problems into executable plans for defense and national security organizations and the mission-driven organizations that serve their communities." />
+  <link rel="canonical" href="https://www.clearpathstrategiesllc.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ClearPath Strategies" />
+  <meta property="og:url" content="https://www.clearpathstrategiesllc.com/" />
+  <meta property="og:title" content="ClearPath Strategies — Executable Plans for Defense and Mission-Driven Organizations" />
+  <meta property="og:description" content="Strategic and operational planning, force design and problem framing from a retired Marine Corps strategic planner. SBA-certified SDVOSB." />
+  <meta property="og:image" content="https://www.clearpathstrategiesllc.com/images/dave-saunders.jpg" />
+  <meta property="og:image:alt" content="Dave Saunders, founder of ClearPath Strategies" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1f35'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23c49a3c'%3EC%3C/text%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
@@ -608,15 +620,68 @@
       to   { opacity: 1; transform: translateY(0); }
     }
 
-    .fade-in {
+    /* Content stays visible if JavaScript fails; only hide it when the script can reveal it */
+    .js .fade-in {
       opacity: 0;
       transform: translateY(24px);
       transition: opacity 0.65s ease, transform 0.65s ease;
     }
 
-    .fade-in.visible {
+    .js .fade-in.visible {
       opacity: 1;
       transform: none;
+    }
+
+    /* ── DOING BUSINESS ── */
+    .federal {
+      background: var(--white);
+    }
+
+    .federal-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .federal-intro {
+      color: var(--text-light);
+      line-height: 1.8;
+      font-weight: 300;
+      margin: 1.25rem 0 2.25rem;
+      max-width: 680px;
+    }
+
+    .federal-list {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      border-top: 1px solid #e8e0d0;
+    }
+
+    .federal-list dt,
+    .federal-list dd {
+      padding: 1rem 0;
+      border-bottom: 1px solid #e8e0d0;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .federal-list dt {
+      color: var(--navy);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+
+    .federal-list dd {
+      color: var(--text-light);
+      font-weight: 300;
+    }
+
+    .federal-list a {
+      color: var(--navy);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .fade-in { transition: none; }
+      .hero-eyebrow, .hero h1, .hero-sub, .hero-actions { animation: none; opacity: 1; }
     }
 
     /* ── RESPONSIVE ── */
@@ -658,6 +723,10 @@
 
       .proof-bar { padding: 1.25rem 1.5rem; gap: 1.5rem; }
 
+      .federal-list { grid-template-columns: 1fr; }
+      .federal-list dt { padding-bottom: 0; border-bottom: none; }
+      .federal-list dd { padding-top: 0.25rem; }
+
       .services-header { flex-direction: column; align-items: flex-start; }
     }
   </style>
@@ -677,10 +746,11 @@
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#bio">Bio</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#engagements">Work</a></li>
+      <li><a href="#bio">Bio</a></li>
       <li><a href="#approach">Approach</a></li>
+      <li><a href="#engagements">Work</a></li>
+      <li><a href="#federal">Contracting</a></li>
       <li><a href="#contact" class="nav-cta">Work with Us</a></li>
     </ul>
   </nav>
@@ -695,9 +765,9 @@
         <span>Military-Grade Problem Solving</span>
       </div>
       <h1>When the problem is hard,<br><em>clarity</em> is the strategy.</h1>
-      <p class="hero-sub">ClearPath brings 20+ years of military experience and rigorous analytical discipline to help organizations untangle complex problems, align their teams, and move forward with confidence.</p>
+      <p class="hero-sub">ClearPath turns hard problems into executable plans for defense and national security organizations, and the mission-driven organizations that serve their communities. Twenty-plus years of Marine Corps planning, applied to your mission.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Schedule a Call</a>
+        <a href="#contact" class="btn-primary">Get in Touch</a>
         <a href="#services" class="btn-ghost">See Our Services</a>
       </div>
     </div>
@@ -729,11 +799,17 @@
       </svg>
       <span>Provincetown, MA — Serving Clients Nationwide</span>
     </div>
+    <div class="proof-item">
+      <svg class="proof-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/>
+      </svg>
+      <span>SBA-Certified Service-Disabled Veteran-Owned Small Business</span>
+    </div>
   </div>
 
   <!-- ABOUT STRIP -->
   <div class="about-strip" id="about">
-    <div class="about-image">
+    <div class="about-image" role="img" aria-label="Portrait of Dave Saunders, founder of ClearPath Strategies">
       <div class="about-image-overlay"></div>
     </div>
     <div class="about-text fade-in">
@@ -756,7 +832,7 @@
           <span>B.S. Civil Engineering</span>
         </div>
       </div>
-      <p>Dave Saunders is a retired Marine Corps officer with over two decades of experience leading complex planning efforts across the Pacific, Afghanistan, and the highest levels of the Pentagon — including serving on the Commandant of the Marine Corps Action Group.</p>
+      <p>Dave Saunders is a retired Marine Corps officer with over two decades of experience leading complex planning efforts across the Pacific, Afghanistan, and Headquarters Marine Corps — including serving on the Commandant of the Marine Corps Action Group.</p>
       <p>He founded ClearPath on a simple belief: the problem-solving disciplines that work in high-stakes military environments work everywhere else too — and most organizations never get access to them.</p>
       <a href="#bio" class="btn-primary" style="align-self: flex-start; margin-top: 0.5rem;">Read Full Bio</a>
     </div>
@@ -800,6 +876,12 @@
           <p>Some of the most important work an organization can do happens in a room — if the room is structured well. ClearPath designs and facilitates working sessions that generate real decisions, not just good discussions. Whether you need a leadership offsite, a strategic planning session, or a focused problem-solving workshop, we bring structure, neutrality, and the experience to keep things moving toward outcomes.</p>
           <a href="#contact" class="service-arrow">Let's talk →</a>
         </div>
+        <div class="service-card" style="grid-column: 1 / -1;">
+          <div class="service-number">05</div>
+          <h3>Defense &amp; National Security Planning</h3>
+          <p>Operational planning, force design, and planning support for the teams building tools for military planners. ClearPath brings headquarters-level force design and Marine Expeditionary Force planning experience to defense organizations: structuring a planning process that holds up under pressure, finding where a force design effort is stuck, and building doctrinally sound planning templates that let users plan well without years of staff experience.</p>
+          <a href="#contact" class="service-arrow">Let's talk →</a>
+        </div>
       </div>
     </div>
   </section>
@@ -820,11 +902,13 @@
 
         <p style="margin-bottom: 1.25rem;">His operational experience includes a combat deployment to Afghanistan, where he orchestrated the closure of an austere forward operating base — coordinating the simultaneous drawdown of 3,000 personnel, $65 million in equipment, remediation of 320 acres of land, and the demolition of 15 structures. He also led the military's COVID response planning on Okinawa in early 2020, standing up a joint crisis team from scratch before most organizations had begun to respond.</p>
 
-        <p style="margin-bottom: 1.25rem;">Dave has worked extensively in multi-national and interagency environments, including bilateral engagements with the Japanese Ministry of Defense and Foreign Affairs, multi-national planning exercises in the Philippines, and most recently as an adjunct professor at the Saudi Arabian National Guard's Command and General Staff College in Riyadh, where he taught future military leaders to use history as a framework for critical thinking.</p>
+        <p style="margin-bottom: 1.25rem;">Dave has worked extensively in multi-national and interagency environments, including bilateral engagements with the Japanese Ministry of Defense and Foreign Affairs, multi-national planning exercises in the Philippines, and as an adjunct professor at the Saudi Arabian National Guard's Command and General Staff College in Riyadh, where he taught future military leaders to use history as a framework for critical thinking.</p>
+
+        <p style="margin-bottom: 1.25rem;">Today, alongside leading ClearPath, Dave is an adjunct fellow at the China Aerospace Studies Institute and serves on the boards of the Cape &amp; Islands Veterans Outreach Center and The Village School.</p>
 
         <p style="margin-bottom: 1.25rem;">He holds a Bachelor of Science in Civil Engineering from Cornell University, a Master of Arts in International Relations from Webster University, a Master of Arts in Operational Studies from the Marine Corps School of Advanced Warfighting, and a Master of Arts in National Security Studies from the U.S. Army War College. He is an Olmsted Scholar — a highly selective fellowship that placed him at Mohammed V University in Rabat, Morocco for deep cultural and language immersion — and a fellow of MIT's Seminar XXI national security program. He holds an active Top Secret security clearance and has conversational Arabic.</p>
 
-        <p style="margin-bottom: 2rem;">Dave lives on Cape Cod with his wife and children. He founded ClearPath to make the problem-solving disciplines of military strategic planning available to the nonprofits, startups, and mission-driven organizations that need them most.</p>
+        <p style="margin-bottom: 2rem;">Dave lives on Cape Cod with his wife and children. He founded ClearPath to make the problem-solving disciplines of military strategic planning available to defense and national security organizations, and to the nonprofits, startups, and mission-driven organizations that need them most.</p>
 
         <a href="#contact" class="btn-primary">Work with Dave</a>
       </div>
@@ -900,6 +984,31 @@
     </div>
   </section>
 
+  <!-- DOING BUSINESS WITH CLEARPATH -->
+  <section class="federal" id="federal">
+    <div class="federal-inner">
+      <div class="section-label fade-in">
+        <div class="section-label-line"></div>
+        <span>Doing Business with ClearPath</span>
+      </div>
+      <h2 class="fade-in">Contracting information.</h2>
+      <p class="federal-intro fade-in">ClearPath Strategies, LLC is an SBA-certified Service-Disabled Veteran-Owned Small Business, registered in SAM.gov and ready to support federal, state, and institutional buyers.</p>
+      <!-- Add CAGE code and NAICS codes (primary first) here once assigned in SAM. Add capability statement PDF link when ready. -->
+      <dl class="federal-list fade-in">
+        <dt>Certification</dt>
+        <dd>Service-Disabled Veteran-Owned Small Business (SDVOSB), certified by SBA under VetCert. Verify in <a href="https://search.certifications.sba.gov/" target="_blank" rel="noopener">SBA Small Business Search</a>.</dd>
+        <dt>UEI</dt>
+        <dd>NGAAFXTARQ96</dd>
+        <dt>Core competencies</dt>
+        <dd>Strategic and operational planning, force design, problem framing, organizational alignment, workshop facilitation</dd>
+        <dt>Point of contact</dt>
+        <dd>David Saunders, President · <a href="mailto:dave@clearpathstrategiesllc.com">dave@clearpathstrategiesllc.com</a> · <a href="tel:9103760479">(910) 376-0479</a></dd>
+        <dt>Address</dt>
+        <dd>3 Freeman St, Suite 2, Provincetown, MA 02657</dd>
+      </dl>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section class="cta-section" id="contact">
     <div class="section-label fade-in" style="justify-content: center;">
@@ -910,7 +1019,7 @@
     <p class="fade-in">Whether you're stuck, scaling, or simply need a second set of eyes — we're here for the conversation. No pitch, no pressure.</p>
     <div class="fade-in" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
       <a href="tel:9103760479" class="btn-primary">Call (910) 376-0479</a>
-      <a href="mailto:contact@clearpathstrategiesllc.com" class="btn-ghost" style="border-color: #aaa; color: var(--text);">Send an Email</a>
+      <a href="mailto:dave@clearpathstrategiesllc.com" class="btn-ghost" style="border-color: #aaa; color: var(--text);">Email dave@clearpathstrategiesllc.com</a>
     </div>
   </section>
 
@@ -919,7 +1028,8 @@
     <div class="footer-logo">ClearPath Strategies</div>
     <div class="footer-info">
       <p>3 Freeman St, Suite 2 · Provincetown, MA 02657</p>
-      <p><a href="tel:9103760479">(910) 376-0479</a> &nbsp;·&nbsp; <a href="mailto:contact@clearpathstrategiesllc.com">contact@clearpathstrategiesllc.com</a></p>
+      <p><a href="tel:9103760479">(910) 376-0479</a> &nbsp;·&nbsp; <a href="mailto:dave@clearpathstrategiesllc.com">dave@clearpathstrategiesllc.com</a></p>
+      <p>SBA-Certified SDVOSB &nbsp;·&nbsp; UEI NGAAFXTARQ96</p>
       <p style="margin-top:0.5rem; color: rgba(255,255,255,0.25); font-size:0.72rem;">© 2026 ClearPath Strategies, LLC</p>
     </div>
   </footer>
