@@ -3,7 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClearPath Strategies — Military-Grade Problem Solving for Complex Organizations</title>
+  <title>ClearPath Strategies — Executable Plans for Defense and Mission-Driven Organizations</title>
+  <meta name="description" content="ClearPath Strategies is an SBA-certified Service-Disabled Veteran-Owned Small Business that turns hard problems into executable plans for defense and national security organizations and the mission-driven organizations that serve their communities." />
+  <link rel="canonical" href="https://www.clearpathstrategiesllc.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ClearPath Strategies" />
+  <meta property="og:url" content="https://www.clearpathstrategiesllc.com/" />
+  <meta property="og:title" content="ClearPath Strategies — Executable Plans for Defense and Mission-Driven Organizations" />
+  <meta property="og:description" content="Strategic and operational planning, force design and problem framing from a retired Marine Corps strategic planner. SBA-certified SDVOSB." />
+  <meta property="og:image" content="https://www.clearpathstrategiesllc.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="627" />
+  <meta property="og:image:alt" content="ClearPath Strategies, LLC logo: executable plans for defense and mission-driven organizations" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
@@ -21,6 +38,7 @@
     }
 
     html { scroll-behavior: smooth; }
+    [id] { scroll-margin-top: 72px; }
 
     body {
       font-family: 'DM Sans', sans-serif;
@@ -148,7 +166,7 @@
       position: relative;
       z-index: 2;
       padding: 10rem 3rem 6rem;
-      max-width: 760px;
+      max-width: 1000px;
     }
 
     .hero-eyebrow {
@@ -608,15 +626,68 @@
       to   { opacity: 1; transform: translateY(0); }
     }
 
-    .fade-in {
+    /* Content stays visible if JavaScript fails; only hide it when the script can reveal it */
+    .js .fade-in {
       opacity: 0;
       transform: translateY(24px);
       transition: opacity 0.65s ease, transform 0.65s ease;
     }
 
-    .fade-in.visible {
+    .js .fade-in.visible {
       opacity: 1;
       transform: none;
+    }
+
+    /* ── DOING BUSINESS ── */
+    .federal {
+      background: var(--white);
+    }
+
+    .federal-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .federal-intro {
+      color: var(--text-light);
+      line-height: 1.8;
+      font-weight: 300;
+      margin: 1.25rem 0 2.25rem;
+      max-width: 680px;
+    }
+
+    .federal-list {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      border-top: 1px solid #e8e0d0;
+    }
+
+    .federal-list dt,
+    .federal-list dd {
+      padding: 1rem 0;
+      border-bottom: 1px solid #e8e0d0;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .federal-list dt {
+      color: var(--navy);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+
+    .federal-list dd {
+      color: var(--text-light);
+      font-weight: 300;
+    }
+
+    .federal-list a {
+      color: var(--navy);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .fade-in { transition: none; }
+      .hero-eyebrow, .hero h1, .hero-sub, .hero-actions { animation: none; opacity: 1; }
     }
 
     /* ── RESPONSIVE ── */
@@ -640,6 +711,7 @@
       .nav-links .nav-cta { display: inline-block; margin-top: 0.75rem; padding: 0.75rem 1.25rem; }
 
       .hero-content { padding: 8rem 1.5rem 4rem; }
+      .hero h1 { text-wrap: balance; }
 
       .about-strip { grid-template-columns: 1fr; }
       .about-image { min-height: 300px; }
@@ -657,6 +729,10 @@
       .footer-info { text-align: center; }
 
       .proof-bar { padding: 1.25rem 1.5rem; gap: 1.5rem; }
+
+      .federal-list { grid-template-columns: 1fr; }
+      .federal-list dt { padding-bottom: 0; border-bottom: none; }
+      .federal-list dd { padding-top: 0.25rem; }
 
       .services-header { flex-direction: column; align-items: flex-start; }
     }
@@ -677,10 +753,11 @@
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#bio">Bio</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#engagements">Work</a></li>
+      <li><a href="#bio">Bio</a></li>
       <li><a href="#approach">Approach</a></li>
+      <li><a href="#engagements">Work</a></li>
+      <li><a href="#federal">Contracting</a></li>
       <li><a href="#contact" class="nav-cta">Work with Us</a></li>
     </ul>
   </nav>
@@ -695,9 +772,9 @@
         <span>Military-Grade Problem Solving</span>
       </div>
       <h1>When the problem is hard,<br><em>clarity</em> is the strategy.</h1>
-      <p class="hero-sub">ClearPath brings 20+ years of military experience and rigorous analytical discipline to help organizations untangle complex problems, align their teams, and move forward with confidence.</p>
+      <p class="hero-sub">ClearPath turns hard problems into executable plans for defense and national security organizations, and the mission-driven organizations that serve their communities. Twenty-plus years of Marine Corps planning, applied to your mission.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Schedule a Call</a>
+        <a href="#contact" class="btn-primary">Get in Touch</a>
         <a href="#services" class="btn-ghost">See Our Services</a>
       </div>
     </div>
@@ -729,11 +806,17 @@
       </svg>
       <span>Provincetown, MA — Serving Clients Nationwide</span>
     </div>
+    <div class="proof-item">
+      <svg class="proof-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/>
+      </svg>
+      <span>SBA-Certified Service-Disabled Veteran-Owned Small Business</span>
+    </div>
   </div>
 
   <!-- ABOUT STRIP -->
   <div class="about-strip" id="about">
-    <div class="about-image">
+    <div class="about-image" role="img" aria-label="Portrait of Dave Saunders, founder of ClearPath Strategies">
       <div class="about-image-overlay"></div>
     </div>
     <div class="about-text fade-in">
@@ -756,7 +839,7 @@
           <span>B.S. Civil Engineering</span>
         </div>
       </div>
-      <p>Dave Saunders is a retired Marine Corps officer with over two decades of experience leading complex planning efforts across the Pacific, Afghanistan, and the highest levels of the Pentagon — including serving on the Commandant of the Marine Corps Action Group.</p>
+      <p>Dave Saunders is a retired Marine Corps officer with over two decades of experience leading complex planning efforts across the Pacific, Afghanistan, and Headquarters Marine Corps — including serving on the Commandant of the Marine Corps Action Group.</p>
       <p>He founded ClearPath on a simple belief: the problem-solving disciplines that work in high-stakes military environments work everywhere else too — and most organizations never get access to them.</p>
       <a href="#bio" class="btn-primary" style="align-self: flex-start; margin-top: 0.5rem;">Read Full Bio</a>
     </div>
@@ -800,6 +883,12 @@
           <p>Some of the most important work an organization can do happens in a room — if the room is structured well. ClearPath designs and facilitates working sessions that generate real decisions, not just good discussions. Whether you need a leadership offsite, a strategic planning session, or a focused problem-solving workshop, we bring structure, neutrality, and the experience to keep things moving toward outcomes.</p>
           <a href="#contact" class="service-arrow">Let's talk →</a>
         </div>
+        <div class="service-card" style="grid-column: 1 / -1;">
+          <div class="service-number">05</div>
+          <h3>Defense &amp; National Security Planning</h3>
+          <p>Operational planning, force design, and planning support for the teams building tools for military planners. ClearPath brings headquarters-level force design and Marine Expeditionary Force planning experience to defense organizations: structuring a planning process that holds up under pressure, finding where a force design effort is stuck, and building doctrinally sound planning templates that let users plan well without years of staff experience.</p>
+          <a href="#contact" class="service-arrow">Let's talk →</a>
+        </div>
       </div>
     </div>
   </section>
@@ -820,11 +909,13 @@
 
         <p style="margin-bottom: 1.25rem;">His operational experience includes a combat deployment to Afghanistan, where he orchestrated the closure of an austere forward operating base — coordinating the simultaneous drawdown of 3,000 personnel, $65 million in equipment, remediation of 320 acres of land, and the demolition of 15 structures. He also led the military's COVID response planning on Okinawa in early 2020, standing up a joint crisis team from scratch before most organizations had begun to respond.</p>
 
-        <p style="margin-bottom: 1.25rem;">Dave has worked extensively in multi-national and interagency environments, including bilateral engagements with the Japanese Ministry of Defense and Foreign Affairs, multi-national planning exercises in the Philippines, and most recently as an adjunct professor at the Saudi Arabian National Guard's Command and General Staff College in Riyadh, where he taught future military leaders to use history as a framework for critical thinking.</p>
+        <p style="margin-bottom: 1.25rem;">Dave has worked extensively in multi-national and interagency environments, including bilateral engagements with the Japanese Ministry of Defense and Foreign Affairs, multi-national planning exercises in the Philippines, and as an adjunct professor at the Saudi Arabian National Guard's Command and General Staff College in Riyadh, where he taught future military leaders to use history as a framework for critical thinking.</p>
 
-        <p style="margin-bottom: 1.25rem;">He holds a Bachelor of Science in Civil Engineering from Cornell University, a Master of Arts in International Relations from Webster University, a Master of Arts in Operational Studies from the Marine Corps School of Advanced Warfighting, and a Master of Arts in National Security Studies from the U.S. Army War College. He is an Olmsted Scholar — a highly selective fellowship that placed him at Mohammed V University in Rabat, Morocco for deep cultural and language immersion — and a fellow of MIT's Seminar XXI national security program. He holds an active Top Secret security clearance and has conversational Arabic.</p>
+        <p style="margin-bottom: 1.25rem;">Today, alongside leading ClearPath, Dave advises Dunedain Systems on AI-enabled military planning, is an adjunct fellow at the China Aerospace Studies Institute, and serves on the boards of the Cape &amp; Islands Veterans Outreach Center and The Village School.</p>
 
-        <p style="margin-bottom: 2rem;">Dave lives on Cape Cod with his wife and children. He founded ClearPath to make the problem-solving disciplines of military strategic planning available to the nonprofits, startups, and mission-driven organizations that need them most.</p>
+        <p style="margin-bottom: 1.25rem;">He holds a Bachelor of Science in Civil Engineering from Cornell University, a Master of Arts in International Relations from Webster University, a Master of Operational Studies from the Marine Corps University School of Advanced Warfighting, and a Master of Strategic Studies from the U.S. Army War College. He is an Olmsted Scholar — a highly selective fellowship that placed him at Mohammed V University in Rabat, Morocco for deep cultural and language immersion — and a fellow of MIT's Seminar XXI national security program. He speaks conversational Arabic.</p>
+
+        <p style="margin-bottom: 2rem;">Dave lives on Cape Cod with his wife and children. He founded ClearPath to make the problem-solving disciplines of military strategic planning available to defense and national security organizations, and to the nonprofits, startups, and mission-driven organizations that need them most.</p>
 
         <a href="#contact" class="btn-primary">Work with Dave</a>
       </div>
@@ -873,30 +964,71 @@
       </div>
       <h2 class="fade-in" style="margin-bottom: 3.5rem;">Work that speaks<br>for itself.</h2>
 
-      <div class="fade-in" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: #d4ccc0;">
+      <div class="fade-in" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5px; background: #d4ccc0;">
 
         <div style="background: var(--white); padding: 2.5rem 2.25rem;">
           <div style="font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 900; color: rgba(196,154,60,0.15); line-height: 1; margin-bottom: 1.25rem;">01</div>
           <div style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem;">Higher Education · Strategic Planning</div>
-          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">5-Year Strategic Plan, Small Liberal Arts College</h3>
-          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">Led the full arc of a 5-year strategic planning engagement — from initial problem framing through board approval. Work included developing assessment criteria, integrating budget planning, and building a phased implementation timeline. The plan was adopted in full by the institution's board of directors.</p>
+          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">Vision 2039 Strategic Plan, Virginia Military Institute</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">Led VMI's five-year strategic plan from problem framing through board approval: 5 initiatives, 10 goals and 27 objectives. An on-site planning team gave every objective an owner and a measure, built the milestone plan and a Superintendent's dashboard, and prepared the Board of Visitors brief. The Board adopted the plan in full.</p>
         </div>
 
         <div style="background: var(--white); padding: 2.5rem 2.25rem;">
           <div style="font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 900; color: rgba(196,154,60,0.15); line-height: 1; margin-bottom: 1.25rem;">02</div>
-          <div style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem;">Defense Technology · Advisory &amp; Product</div>
-          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">Planning Advisory &amp; User Enablement, Defense Tech Startup</h3>
-          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">Advised an early-stage defense technology firm on the application of their AI agent to military planning contexts. Served as a super user to stress-test the product, identify gaps, and develop a library of doctrinally sound planning templates — enabling end users to conduct rigorous military planning without prior expertise.</p>
+          <div style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem;">Higher Education · Operations Planning</div>
+          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">Athletics Operations Plan, Virginia Military Institute</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">A four-phase operations plan for VMI's 18 NCAA Division I sports, nested under the institutional strategic plan. The work covers benchmarking against peer programs, performance metrics, standard operating procedures, and a staff transition plan.</p>
         </div>
 
         <div style="background: var(--white); padding: 2.5rem 2.25rem;">
           <div style="font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 900; color: rgba(196,154,60,0.15); line-height: 1; margin-bottom: 1.25rem;">03</div>
+          <div style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem;">Defense Technology · Advisory &amp; Business Development</div>
+          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">Planning Advisory, Dunedain Systems</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">Advisor to Dunedain Systems on Warmind, its agentic AI planning tool. Stress-tested the product as a super user against Marine Corps and Army planning processes, built a library of doctrinally sound planning templates, and delivered super-user training to military planners. Also built Dunedain's business development system: capture plans, a weighted pipeline tracker, and proposal standards.</p>
+        </div>
+
+        <div style="background: var(--white); padding: 2.5rem 2.25rem;">
+          <div style="font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 900; color: rgba(196,154,60,0.15); line-height: 1; margin-bottom: 1.25rem;">04</div>
           <div style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem;">Government · Force Design</div>
-          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">Force Design Advisory, Military Client</h3>
-          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">Provided subject matter expertise to a military client navigating a complex force design process. Identified structural roadblocks, developed recommended solutions, and advised on ways to streamline and better integrate the planning process — drawing on direct experience shaping Marine Corps force design at the headquarters level.</p>
+          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.85rem; line-height: 1.3;">Force Design Advisory, Defense Ministry Transformation</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); line-height: 1.75; font-weight: 300;">Force design subject matter expert to a consulting team supporting a defense ministry's transformation program. Benchmarked U.S. Marine Corps Force Design 2030 and the Army's Mobile Brigade Combat Team program across 13 dimensions, grounded the client's initiative sequencing framework in doctrine, and reviewed deliverables before they reached ministry leadership.</p>
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <!-- DOING BUSINESS WITH CLEARPATH -->
+  <section class="federal" id="federal">
+    <div class="federal-inner">
+      <div class="section-label fade-in">
+        <div class="section-label-line"></div>
+        <span>Doing Business with ClearPath</span>
+      </div>
+      <h2 class="fade-in">Contracting information.</h2>
+      <p class="federal-intro fade-in">ClearPath Strategies, LLC is an SBA-certified Service-Disabled Veteran-Owned Small Business, registered in SAM.gov and ready to support federal, state, and institutional buyers.</p>
+      <dl class="federal-list fade-in">
+        <dt>Certification</dt>
+        <dd>Service-Disabled Veteran-Owned Small Business (SDVOSB), certified by SBA under VetCert. Verify in <a href="https://search.certifications.sba.gov/" target="_blank" rel="noopener">SBA Small Business Search</a>.</dd>
+        <dt>UEI / CAGE</dt>
+        <dd>NGAAFXTARQ96 / 26UN4 · SAM.gov active</dd>
+        <dt>NAICS</dt>
+        <dd>541611 Administrative and General Management Consulting (primary) · 541618 Other Management Consulting · 541690 Other Scientific and Technical Consulting · 611430 Professional and Management Development Training</dd>
+        <dt>PSC</dt>
+        <dd>R406 Policy Review/Development · R408 Program Management/Support · R410 Program Evaluation/Review/Development · U008 Training/Curriculum Development</dd>
+        <dt>Core competencies</dt>
+        <dd>Strategic planning, assessment, organizational design, planning facilitation, red teaming, concepts and force design</dd>
+        <dt>Acquisition paths</dt>
+        <dd>SDVOSB set-aside, SDVOSB sole-source, open market, micro-purchase. Fixed price, time and materials, or purchase order; government purchase card accepted.</dd>
+        <dt>State registrations</dt>
+        <dd>Massachusetts SDO Small Business Purchasing Program · Massachusetts COMMBUYS · Virginia eVA</dd>
+        <dt>Capability statement</dt>
+        <dd><a href="/ClearPath-Capability-Statement.pdf" target="_blank" rel="noopener">Download the capability statement (PDF, one page)</a></dd>
+        <dt>Point of contact</dt>
+        <dd>David Saunders, President · <a href="mailto:dave@clearpathstrategiesllc.com">dave@clearpathstrategiesllc.com</a> · <a href="tel:9103760479">(910) 376-0479</a></dd>
+        <dt>Address</dt>
+        <dd>3 Freeman St, Suite 2, Provincetown, MA 02657</dd>
+      </dl>
     </div>
   </section>
 
@@ -920,6 +1052,8 @@
     <div class="footer-info">
       <p>3 Freeman St, Suite 2 · Provincetown, MA 02657</p>
       <p><a href="tel:9103760479">(910) 376-0479</a> &nbsp;·&nbsp; <a href="mailto:contact@clearpathstrategiesllc.com">contact@clearpathstrategiesllc.com</a></p>
+      <p>SBA-Certified SDVOSB &nbsp;·&nbsp; UEI NGAAFXTARQ96 &nbsp;·&nbsp; CAGE 26UN4 &nbsp;·&nbsp; <a href="/ClearPath-Capability-Statement.pdf" target="_blank" rel="noopener">Capability statement</a></p>
+      <p><a href="https://www.linkedin.com/in/daveesaunders/" target="_blank" rel="noopener">Dave Saunders on LinkedIn</a></p>
       <p style="margin-top:0.5rem; color: rgba(255,255,255,0.25); font-size:0.72rem;">© 2026 ClearPath Strategies, LLC</p>
     </div>
   </footer>
