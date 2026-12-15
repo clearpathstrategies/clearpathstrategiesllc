@@ -1,0 +1,27 @@
+# ClearPath Strategies — clearpathstrategiesllc.com
+# All crawlers may read the site. AI search crawlers are named explicitly
+# so a future blanket rule can't shut them out by accident.
+
+User-agent: *
+Allow: /
+
+# AI search and answer engines (these cite sources in their answers)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://www.clearpathstrategiesllc.com/sitemap.xml
